@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Musrenbang Desa Ranokomea</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            light: '#e0f2fe',
+                            DEFAULT: '#0ea5e9',
+                            dark: '#0284c7',
+                            accent: '#f59e0b'
+                        }
+                    },
+                    animation: {
+                        'blob': 'blob 7s infinite',
+                        'fade-in': 'fadeIn 1s ease-out',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        },
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .kop-garis {
+            border-bottom: 4px double #1f2937;
+            margin-top: 10px;
+            margin-bottom: 20px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased font-sans relative overflow-x-hidden min-h-screen selection:bg-brand-DEFAULT selection:text-white">
+
+    <!-- Animated Background Background -->
+    <div class="fixed inset-0 w-full h-full z-0 overflow-hidden pointer-events-none">
+        <div class="absolute top-0 -left-4 w-72 h-72 bg-blue-400 rounded-full mix-blend-multiply filter blur-2xl opacity-40 animate-blob"></div>
+        <div class="absolute top-0 -right-4 w-72 h-72 bg-yellow-300 rounded-full mix-blend-multiply filter blur-2xl opacity-40 animate-blob animation-delay-2000"></div>
+        <div class="absolute -bottom-8 left-20 w-72 h-72 bg-emerald-400 rounded-full mix-blend-multiply filter blur-2xl opacity-40 animate-blob animation-delay-4000"></div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="relative z-10 container mx-auto px-4 py-8 max-w-4xl">
+        
+        <!-- Invitation Card -->
+        <div class="glass-card shadow-2xl rounded-3xl overflow-hidden border border-white/50 animate-fade-in">
+            
+            <!-- Top Banner/Accent -->
+            <div class="h-3 w-full bg-gradient-to-r from-brand-DEFAULT via-teal-400 to-brand-accent"></div>
+
+            <div class="p-6 md:p-12">
+                <!-- KOP SURAT -->
+                <header class="flex items-center justify-between mb-2">
+                    <!-- Logo Kabupaten -->
+                    <div class="w-20 md:w-28 flex-shrink-0">
+                        <img src="bombana.png" 
+                             alt="Logo Kabupaten Bombana" 
+                             class="w-full h-auto drop-shadow-md object-contain"
+                             onerror="this.onerror=null; this.src='https://placehold.co/200x250/transparent/1e3a8a?text=Logo+Bombana';">
+                    </div>
+                    
+                    <!-- Text Kop -->
+                    <div class="flex-1 text-center px-4">
+                        <h1 class="text-xl md:text-2xl font-serif font-bold text-gray-900 leading-tight">PEMERINTAH KABUPATEN BOMBANA</h1>
+                        <h2 class="text-lg md:text-xl font-serif font-bold text-gray-900 leading-tight">KECAMATAN POLEANG BARAT</h2>
+                        <h3 class="text-2xl md:text-3xl font-serif font-bold text-gray-900 tracking-wide mt-1">DESA RANOKOMEA</h3>
+                        <p class="text-xs md:text-sm text-gray-600 mt-2 font-medium">Alamat: Jl. Poros Desa Ranokomea, Kode Pos 93772</p>
+                    </div>
+                    
+                    <!-- Right Spacer for balance -->
+                    <div class="w-20 md:w-28 hidden md:block"></div>
+                </header>
+                
+                <div class="kop-garis"></div>
+
+                <!-- Letter Content -->
+                <div class="flex flex-col md:flex-row justify-between text-sm md:text-base mb-8 gap-6">
+                    <!-- Meta Surat -->
+                    <div class="space-y-1 text-gray-700">
+                        <div class="flex"><span class="w-20 font-semibold">Nomor</span><span>: 005 / ______ / 2026</span></div>
+                        <div class="flex"><span class="w-20 font-semibold">Lampiran</span><span>: -</span></div>
+                        <div class="flex"><span class="w-20 font-semibold">Perihal</span><span class="font-bold text-brand-dark">: Undangan Musrenbang Desa Tahun Anggaran 2027</span></div>
+                    </div>
+
+                    <!-- Tujuan Surat -->
+                    <div class="bg-blue-50/50 p-4 rounded-xl border border-blue-100 max-w-sm w-full shadow-sm">
+                        <p class="font-semibold text-gray-800 mb-2">Kepada Yth.</p>
+                        <ol class="list-decimal list-inside text-gray-700 space-y-1 ml-1">
+                            <li>Ketua BPD Desa Ranokomea</li>
+                            <li>Tokoh Masyarakat / Agama / Pemuda</li>
+                            <li>Ketua TP-PKK Desa Ranokomea</li>
+                            <li>Para Ketua RT/RW se-Desa Ranokomea</li>
+                            <li>Segenap Masyarakat Desa Ranokomea</li>
+                        </ol>
+                        <p class="mt-2 font-semibold text-gray-800">di-<br><span class="ml-4">Tempat</span></p>
+                    </div>
+                </div>
+
+                <!-- Isi Surat -->
+                <div class="space-y-5 text-gray-700 leading-relaxed text-justify mb-8">
+                    <p class="font-semibold italic text-gray-900">Assalamu’alaikum Warahmatullahi Wabarakatuh / Salam Sejahtera,</p>
+                    
+                    <p>Dalam rangka menyusun Rencana Kerja Pemerintah Desa (RKPDes) dan menjaring aspirasi masyarakat terkait prioritas pembangunan di tingkat desa, maka kami Pemerintah Desa Ranokomea mengundang Bapak/Ibu/Saudara(i) untuk hadir dalam kegiatan Musyawarah Perencanaan Pembangunan (Musrenbang) Desa, yang akan dilaksanakan pada:</p>
+                </div>
+
+                <!-- Event Details Card -->
+                <div class="bg-gradient-to-br from-brand-light to-white border border-brand-DEFAULT/20 rounded-2xl p-6 md:p-8 mb-8 shadow-inner transform transition hover:scale-[1.01] duration-300">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-brand-DEFAULT text-white p-3 rounded-full shadow-md mt-1">
+                                <i data-lucide="calendar" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-brand-dark uppercase tracking-wider">Hari / Tanggal</p>
+                                <p class="text-lg font-semibold text-gray-900 mt-1">Kamis, 26 Februari 2026</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-brand-accent text-white p-3 rounded-full shadow-md mt-1">
+                                <i data-lucide="clock" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-yellow-700 uppercase tracking-wider">Waktu</p>
+                                <p class="text-lg font-semibold text-gray-900 mt-1">09.00 WITA s.d Selesai</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-emerald-500 text-white p-3 rounded-full shadow-md mt-1">
+                                <i data-lucide="map-pin" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-emerald-700 uppercase tracking-wider">Tempat</p>
+                                <p class="text-lg font-semibold text-gray-900 mt-1">Aula Kantor Desa Ranokomea</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-purple-500 text-white p-3 rounded-full shadow-md mt-1">
+                                <i data-lucide="clipboard-list" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-purple-700 uppercase tracking-wider">Agenda Utama</p>
+                                <p class="text-base font-medium text-gray-900 mt-1 leading-snug">Pembahasan dan Penetapan Usulan Prioritas Pembangunan Desa Tahun 2027</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Penutup Surat -->
+                <div class="space-y-4 text-gray-700 leading-relaxed text-justify mb-10">
+                    <p>Mengingat pentingnya acara ini demi kemajuan desa kita tercinta, kehadiran Bapak/Ibu sangat kami harapkan sebagai bentuk partisipasi aktif dalam perencanaan pembangunan daerah.</p>
+                    <p>Demikian undangan ini kami sampaikan, atas perhatian dan kehadirannya diucapkan terima kasih.</p>
+                    <p class="font-semibold italic text-gray-900">Wassalamu’alaikum Warahmatullahi Wabarakatuh.</p>
+                </div>
+
+                <!-- TTD Section -->
+                <div class="flex flex-col md:flex-row justify-between items-end mb-8">
+                    <!-- Tembusan -->
+                    <div class="order-2 md:order-1 mt-8 md:mt-0 w-full md:w-auto">
+                        <p class="font-bold underline text-sm mb-1">Tembusan:</p>
+                        <ol class="list-decimal list-inside text-sm text-gray-600">
+                            <li>Camat Poleang Barat di Tempat.</li>
+                            <li>Arsip.</li>
+                        </ol>
+                    </div>
+
+                    <!-- Tanda Tangan -->
+                    <div class="order-1 md:order-2 text-center w-64">
+                        <p class="mb-1 text-gray-800">Ranokomea, 21 Februari 2026</p>
+                        <p class="font-bold text-gray-900 mb-16">Kepala Desa Ranokomea,</p>
+                        
+                        <!-- Area Stempel & TTD Placeholder -->
+                        <div class="relative flex justify-center items-center">
+                            <!-- Fake Stamp -->
+                            <div class="absolute -left-6 -top-12 w-24 h-24 border-4 border-purple-600/40 rounded-full flex items-center justify-center rotate-[-15deg] pointer-events-none">
+                                <div class="w-20 h-20 border border-purple-600/40 rounded-full flex flex-col items-center justify-center text-[8px] font-bold text-purple-600/50 text-center uppercase">
+                                    <span>Pemerintah Desa</span>
+                                    <span class="text-xs">Ranokomea</span>
+                                </div>
+                            </div>
+                            <!-- Fake Signature Line -->
+                            <div class="font-serif text-3xl text-blue-900/60 font-bold italic absolute -top-8 -rotate-12 select-none">Iskandar</div>
+                            
+                            <p class="font-bold text-gray-900 underline underline-offset-4 w-full relative z-10">[ISKANDAR WASE]</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Interactive Section: RSVP & T&C -->
+        <div class="mt-8 grid md:grid-cols-2 gap-8 items-start opacity-0 animate-slide-up" style="animation-delay: 0.3s;">
+            
+            <!-- RSVP Form -->
+            <div class="bg-white rounded-3xl p-6 md:p-8 shadow-xl border border-gray-100 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-brand-light rounded-bl-full -z-10"></div>
+                
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="bg-brand-DEFAULT p-2 rounded-lg text-white">
+                        <i data-lucide="message-square-plus"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800">Konfirmasi Kehadiran</h3>
+                </div>
+                
+                <p class="text-sm text-gray-500 mb-6">Mohon isi formulir di bawah ini untuk mengonfirmasi kehadiran Anda pada acara Musrenbang Desa.</p>
+                
+                <form id="rsvpForm" class="space-y-4">
+                    <div>
+                        <label for="nama" class="block text-sm font-medium text-gray-700 mb-1">Nama Lengkap *</label>
+                        <input type="text" id="nama" required class="w-full px-4 py-2 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-DEFAULT focus:border-brand-DEFAULT outline-none transition" placeholder="Masukkan nama Anda">
+                    </div>
+                    
+                    <div>
+                        <label for="jabatan" class="block text-sm font-medium text-gray-700 mb-1">Jabatan / Utusan / RT *</label>
+                        <input type="text" id="jabatan" required class="w-full px-4 py-2 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-DEFAULT focus:border-brand-DEFAULT outline-none transition" placeholder="Contoh: Ketua RT 01 / Tokoh Agama">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Konfirmasi *</label>
+                        <div class="grid grid-cols-2 gap-4">
+                            <label class="cursor-pointer">
+                                <input type="radio" name="kehadiran" value="Hadir" required class="peer sr-only">
+                                <div class="text-center px-4 py-3 rounded-xl border-2 border-gray-200 peer-checked:border-brand-DEFAULT peer-checked:bg-brand-light peer-checked:text-brand-dark transition font-medium text-gray-600 hover:bg-gray-50">
+                                    Saya Akan Hadir
+                                </div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="kehadiran" value="Tidak Hadir" class="peer sr-only">
+                                <div class="text-center px-4 py-3 rounded-xl border-2 border-gray-200 peer-checked:border-red-500 peer-checked:bg-red-50 peer-checked:text-red-700 transition font-medium text-gray-600 hover:bg-gray-50">
+                                    Berhalangan
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="w-full bg-gradient-to-r from-brand-DEFAULT to-brand-dark hover:from-brand-dark hover:to-brand-DEFAULT text-white font-bold py-3 px-4 rounded-xl shadow-lg transform transition hover:-translate-y-1 hover:shadow-xl focus:outline-none focus:ring-4 focus:ring-brand-DEFAULT/50 flex justify-center items-center gap-2">
+                        <span>Kirim Konfirmasi</span>
+                        <i data-lucide="send" class="w-4 h-4"></i>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Syarat dan Ketentuan -->
+            <div class="bg-gray-900 rounded-3xl p-6 md:p-8 shadow-xl text-white relative overflow-hidden">
+                <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-white/10 rounded-full filter blur-2xl"></div>
+                
+                <div class="flex items-center gap-3 mb-6 relative z-10">
+                    <div class="bg-brand-accent p-2 rounded-lg text-white">
+                        <i data-lucide="shield-alert"></i>
+                    </div>
+                    <h3 class="text-xl font-bold">Syarat & Ketentuan Kehadiran</h3>
+                </div>
+
+                <div class="space-y-4 text-gray-300 text-sm relative z-10">
+                    <div class="flex gap-3 bg-white/5 p-3 rounded-xl border border-white/10">
+                        <i data-lucide="check-circle-2" class="text-emerald-400 w-5 h-5 flex-shrink-0 mt-0.5"></i>
+                        <p><strong>Tepat Waktu:</strong> Peserta diharapkan hadir 15 menit sebelum acara dimulai untuk registrasi.</p>
+                    </div>
+                    <div class="flex gap-3 bg-white/5 p-3 rounded-xl border border-white/10">
+                        <i data-lucide="check-circle-2" class="text-emerald-400 w-5 h-5 flex-shrink-0 mt-0.5"></i>
+                        <p><strong>Pakaian:</strong> Rapi dan Sopan. Bagi aparatur desa menggunakan pakaian dinas sesuai ketentuan hari tersebut. Masyarakat umum disarankan memakai kemeja/batik.</p>
+                    </div>
+                    <div class="flex gap-3 bg-white/5 p-3 rounded-xl border border-white/10">
+                        <i data-lucide="check-circle-2" class="text-emerald-400 w-5 h-5 flex-shrink-0 mt-0.5"></i>
+                        <p><strong>Persiapan:</strong> Membawa catatan usulan/aspirasi tertulis dari masing-masing wilayah (Dusun/RT/RW) atau kelompok masyarakat untuk efisiensi waktu musyawarah.</p>
+                    </div>
+                    <div class="flex gap-3 bg-white/5 p-3 rounded-xl border border-white/10">
+                        <i data-lucide="check-circle-2" class="text-emerald-400 w-5 h-5 flex-shrink-0 mt-0.5"></i>
+                        <p><strong>Protokol:</strong> Menjaga ketertiban dan ketenangan selama penyampaian materi berlangsung.</p>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="mt-8 pt-6 border-t border-gray-700 relative z-10">
+                    <p class="text-sm text-gray-400 mb-2">Informasi lebih lanjut hubungi Panitia:</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="flex items-center gap-2 text-brand-400 hover:text-white transition">
+                            <i data-lucide="phone" class="w-4 h-4"></i>
+                            <span class="text-sm font-medium">0812-3456-7890</span>
+                        </a>
+                        <a href="#" class="flex items-center gap-2 text-emerald-400 hover:text-white transition">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            <span class="text-sm font-medium">WhatsApp Admin</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Footer Footer -->
+        <footer class="text-center mt-12 mb-6 text-sm text-gray-500 animate-slide-up" style="animation-delay: 0.5s;">
+            <p>&copy; 2026 Pemerintah Desa Ranokomea. Undangan Digital Interaktif.</p>
+        </footer>
+
+    </main>
+
+    <!-- Success Modal (Hidden by default) -->
+    <div id="successModal" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl p-8 max-w-sm w-full text-center shadow-2xl transform scale-95 opacity-0 transition-all duration-300" id="modalContent">
+            <div class="mx-auto w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mb-4">
+                <i data-lucide="check" class="w-8 h-8 text-emerald-600"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900 mb-2">Terima Kasih!</h3>
+            <p class="text-gray-600 mb-6" id="modalMessage">Konfirmasi kehadiran Anda telah berhasil kami terima. Kami menantikan kehadiran Anda di acara Musrenbang.</p>
+            <button onclick="closeModal()" class="w-full bg-gray-900 hover:bg-gray-800 text-white font-semibold py-3 px-4 rounded-xl transition shadow-lg">
+                Tutup Peringatan
+            </button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Form Handling
+        const rsvpForm = document.getElementById('rsvpForm');
+        const successModal = document.getElementById('successModal');
+        const modalContent = document.getElementById('modalContent');
+        const modalMessage = document.getElementById('modalMessage');
+
+        rsvpForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const nama = document.getElementById('nama').value;
+            const kehadiran = document.querySelector('input[name="kehadiran"]:checked').value;
+            
+            // Customize message based on attendance
+            if(kehadiran === 'Hadir') {
+                modalMessage.innerHTML = `Terima kasih Bapak/Ibu <strong>${nama}</strong>. Konfirmasi kehadiran Anda telah dicatat. Sampai jumpa di acara!`;
+            } else {
+                modalMessage.innerHTML = `Terima kasih Bapak/Ibu <strong>${nama}</strong> atas konfirmasinya. Kami memaklumi ketidakhadiran Anda.`;
+            }
+
+            // Show Modal
+            successModal.classList.remove('hidden');
+            // Small delay for animation trigger
+            setTimeout(() => {
+                modalContent.classList.remove('scale-95', 'opacity-0');
+                modalContent.classList.add('scale-100', 'opacity-100');
+            }, 10);
+
+            // Reset Form
+            rsvpForm.reset();
+        });
+
+        // Close Modal Function
+        function closeModal() {
+            modalContent.classList.remove('scale-100', 'opacity-100');
+            modalContent.classList.add('scale-95', 'opacity-0');
+            
+            setTimeout(() => {
+                successModal.classList.add('hidden');
+            }, 300);
+        }
+
+        // Close modal when clicking outside
+        successModal.addEventListener('click', function(e) {
+            if (e.target === successModal) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
